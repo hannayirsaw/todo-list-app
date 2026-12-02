@@ -26,6 +26,11 @@ A simple and interactive To-Do List web application built using HTML, CSS, and J
 3. Open `index.html` in your web browser.
 
 
+ Live Demo
+
+[View To-Do List Application]( https://hannayirsaw.github.io/todo-list-app/)
+
+
  Author
 
 Created as a beginner web development project to practice HTML, CSS, and JavaScript.
